@@ -1,11 +1,11 @@
-# Long Bio
+# Speaker bio
 
-Said Saillant, Ph.D., works on AI governance, AI safety, frontier institutions, industrial strategy, and the design of credible public-interest frameworks for advanced AI.
+Said Saillant is a Dominican philosopher and standards researcher at SaferAI, where he works on frontier AI risk management. He is a member of the Dominican Republic’s national mirror committee for ISO/IEC JTC 1/SC 42 and contributes to the OECD’s Expert Group on AI Futures and the Global Partnership on AI (GPAI). In a working group of the International Association for Safe and Ethical AI (IASEAI), he is editing a draft standard for reinforcement-learning environments.
 
-His recent work has focused on AI-ready special economic zones, frontier governance, middle-power diplomacy, Global South strategy for advanced AI, and institutional design that can survive contact with politics. He has contributed to AI policy and legislative design, developed research on institutional models for technology-led development, and participated in international discussions on AI standards, governance, diplomacy, and the long-run societal implications of advanced AI.
+Said is writing a book on special economic zones for AI, building on his fellowship at the Centre for the Governance of AI. He has also advised the UK Department for Science, Innovation and Technology on regulatory sandbox design and coauthored the Latin American Dynamism Project’s report on deep tech in the region.
 
-Said holds a Ph.D. in Philosophy from the Massachusetts Institute of Technology (MIT), an M.B.A. from Quantic School of Business and Technology, and a B.A. summa cum laude from Rutgers University in Philosophy, Psychology, and Cognitive Science.
+He is Executive Director of Societas Sapiens and leads a multi-year archival project on the circulation of philosophical ideas across Latin American and Afro-Caribbean traditions, supported by the Pan American Institute of Geography and History (IPGH).
 
-His work combines philosophical analysis, policy reasoning, strategic judgment, and technical literacy. He speaks and advises on AI governance, AI safety, frontier governance, AI-ready special economic zones, industrial strategy, diplomacy, and the philosophy of advanced AI.
+He holds a PhD in philosophy from MIT and completed a postdoctoral fellowship at Harvard. His earlier work includes serving as Senior Researcher on UNIDO’s AI for Industry Action Plan and policy-risk research at Weiss Asset Management.
 
-For speaking logistics, event requirements, and booking details, please see his [Speaker Rider](./speaker-rider.en.md).
+[Speaking and booking information](./README.md)

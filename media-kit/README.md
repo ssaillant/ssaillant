@@ -1,43 +1,24 @@
-# Media Kit — Said Saillant
+# Media kit · Materiales para prensa y eventos
 
-This folder contains basic materials for event organizers, conference teams, moderators, and media contacts.
+Said Saillant considers invitations for talks and interviews in English and Spanish on frontier AI standards, industrial policy in Latin America, and Latin American and Afro-Caribbean intellectual history, depending on the topic and his availability.
 
-## Included
+Said Saillant considera invitaciones para conferencias y entrevistas en español e inglés sobre normas para la IA de frontera, política industrial en América Latina e historia intelectual latinoamericana y afrocaribeña, según el tema y su disponibilidad.
 
-- [Short Bio](./short-bio.md)
-- [Long Bio](./long-bio.md)
-- [Name Pronunciation](./pronunciation.md)
-- [Speaker Rider (English)](./speaker-rider.en.md)
-- [Speaker Rider (Español)](./speaker-rider.es.md)
+- **Booking and fees** — [English rider](./speaker-rider.en.md) · [Condiciones en español](./speaker-rider.es.md)
+- **English introductions** — [Short bio](./short-bio.md) · [Longer bio](./long-bio.md)
+- **Biografías en español** — [Breve](./short-bio.es.md) · [Ampliada](./long-bio.es.md)
+- **Name pronunciation · Pronunciación** — [Guide](./pronunciation.md)
+- **Photos · Fotografías** — [Preferred headshot](./headshots/said-saillant-headshot-primary.png) · [Alternative headshot](./headshots/said-saillant-headshot-secondary.jpg)
 
-## Languages
+Please use the preferred headshot where possible. Use the supplied biographies when introducing Said or preparing event materials.
 
-- English
-- Spanish
-- Available for talks, panels, interviews, moderation, and Q&A in either language
+Utilicen la fotografía preferida cuando sea posible y las biografías de esta carpeta para las presentaciones y los materiales del evento.
 
-## Headshots
+## Contact · Contacto
 
-- [Primary headshot](./headshots/said-saillant-headshot-primary.png)
-- [Secondary headshot](./headshots/said-saillant-headshot-secondary.jpg)
+- **Societas business and speaking inquiries · Societas e invitaciones:** [ssaillant@societassapiens.org](mailto:ssaillant@societassapiens.org)
+- **SaferAI inquiries · Consultas sobre su trabajo en SaferAI:** [said@safer-ai.org](mailto:said@safer-ai.org)
 
-Please use the primary headshot unless platform constraints or layout needs make the secondary image a better fit.
+[LinkedIn](https://www.linkedin.com/in/saidsaillant/) · [X](https://twitter.com/saidsaillant/)
 
-## Topics
-
-Said speaks on:
-
-- AI governance
-- AI safety
-- frontier governance
-- institutional design
-- AI-ready special economic zones
-- industrial strategy
-- Global South AI policy
-- diplomacy and advanced AI
-- philosophy and politics of advanced AI
-
-## Primary Links
-
-- [LinkedIn](https://www.linkedin.com/in/saidsaillant/)
-- [X / Twitter](https://twitter.com/saidsaillant/)
+[Back to profile · Volver al perfil](../README.md)

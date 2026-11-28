@@ -1,73 +1,16 @@
 # Said Saillant
 
-**Philosopher, AI governance researcher, and institutional strategist**
+I’m a Dominican philosopher and a standards researcher at SaferAI. I earned my PhD in philosophy at MIT and did a postdoc at Harvard.
 
-I work on AI governance, AI safety, frontier institutions, industrial strategy, and the design of credible public-interest frameworks for advanced AI.
+**Frontier AI standards.** I work on how AI developers assess risk and decide whether a system is ready for release. I contribute to international standards through the Dominican Republic’s national mirror committee for ISO/IEC JTC 1/SC 42. In a working group at the [International Association for Safe and Ethical AI (IASEAI)](https://iaseai.org/), I’m editing a draft standard for reinforcement-learning environments. [My work at SaferAI](https://www.safer-ai.org/about/said-saillant)
 
-My recent work focuses on AI-ready special economic zones, middle-power diplomacy, developing-country strategy for advanced AI, and institutional design that can survive contact with politics.
+**Industrial policy in Latin America.** I’m writing a book on how special economic zones could help countries build AI industries and set the terms of investment. I developed the proposal during a fellowship at the Centre for the Governance of AI. [AI Elsewhere interview](https://www.aielsewhere.com/p/how-ai-ready-special-economic-zones) · [Deep-tech report I coauthored for LADP](https://www.ladp.io/en/research/deep-tech)
 
-## What I work on
+**Latin American and Afro-Caribbean intellectual history.** I lead a multi-year archival project tracing how philosophical ideas traveled across the Americas through correspondence, journals, and books. The Pan American Institute of Geography and History (IPGH) supports this work. [Related essay on Dominican philosophy](https://plenamar.acento.com.do/pensamiento/desentranando-la-filosofia-dominicana-un-comentario-constructivo-16443/)
 
-- **AI governance and institutional design**  
-  Advisory councils, standards, regulatory strategy, public-interest oversight, and governance models for advanced AI.
+**Side projects**
 
-- **AI safety and benefit-sharing**  
-  Risk, coordination, and governance approaches that widen access to upside while reducing systemic harm.
+- [Puzzles of Ground, Mapped](https://github.com/ssaillant/ground-map): a machine-checked map of which principles of metaphysical ground can hold together, using Isabelle/HOL proofs and models.
+- [Local Meeting AI](https://github.com/ssaillant/local-meeting-ai): a personal Mac project that produces local, citation-checked meeting notes from HushScribe transcripts using Ollama.
 
-- **Frontier governance**  
-  Institutional innovation, regulatory experimentation, and governance design for emerging technological and economic systems.
-
-- **AI-ready special economic zones**  
-  Research on next-generation SEZs built to attract AI and adjacent industries through legal credibility, state capacity, and international compatibility.
-
-- **Developing-country AI strategy**  
-  Policy and development approaches grounded in actual institutional constraints rather than imported slogans.
-
-- **Philosophy of advanced AI**  
-  Work on agency, value, legitimacy, long-run governance, and the societal implications of transformative AI.
-
-## Recent directions
-
-- Contributed to **AI policy and legislative design** in the Dominican Republic.
-- Developed research and strategy on **AI-ready zones**, **frontier governance**, and institutional models for technology-led development.
-- Worked on **AI for industry**, multilateral strategy, and public-sector approaches to digital transformation.
-- Developed **institutional-design options for a UK regulatory sandbox** compatible with the country’s tradition of regulatory independence.
-- Participated in international discussions on **AI standards**, **governance**, **diplomacy**, and advanced AI.
-
-## Background
-
-- **Ph.D. in Philosophy**, Massachusetts Institute of Technology (MIT)
-- **M.B.A.**, Quantic School of Business and Technology
-- **B.A. summa cum laude**, Rutgers University  
-  Philosophy, Psychology, Cognitive Science
-
-My work draws from philosophy, policy, strategy, and technical literacy. In practice, that means moving from first principles to institutional mechanics without confusing one for the other.
-
-## Speaking & advisory
-
-I speak on:
-
-- AI governance
-- AI safety
-- frontier governance
-- AI-ready special economic zones
-- industrial strategy
-- developing-country AI policy
-- diplomacy and advanced AI
-- philosophy and politics of advanced AI
-
-For speaking topics, logistics, and booking details, see my [Speaker Rider](./speaker-rider.md).
-
-## Selected links
-
-- [LinkedIn](https://www.linkedin.com/in/saidsaillant/)
-- [X / Twitter](https://twitter.com/saidsaillant/)
-- [Speaker Rider](./speaker-rider.md)
-
-## Contact
-
-The cleanest way to reach me for speaking, research, advisory work, or collaboration usually runs through LinkedIn or X.
-
----
-
-_Research, strategy, and policy for AI-ready economies._
+[Media kit and speaking inquiries](./media-kit/README.md) · [LinkedIn](https://www.linkedin.com/in/saidsaillant/)

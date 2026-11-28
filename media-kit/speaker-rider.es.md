@@ -1,168 +1,35 @@
-# Speaker Rider (Español)  
-Said Saillant, Ph.D.  
-[LinkedIn](https://www.linkedin.com/in/saidsaillant/) • [X](https://twitter.com/saidsaillant/)
+# Cómo invitar a Said Saillant como ponente
 
-Gracias por su interés en invitarme como ponente.
+Considero invitaciones para conferencias, talleres y entrevistas en español e inglés, según el tema y mi disponibilidad. Mis temas incluyen las normas para la IA de frontera, incluidas las pruebas para entornos de aprendizaje por refuerzo; la política industrial en América Latina; y la historia del pensamiento filosófico latinoamericano y afrocaribeño.
 
-Ofrezco charlas sobre gobernanza de la IA, seguridad de la IA, governaza de tecnologias fronterizas, diseño institucional, política pública, estrategia industrial, zonas económicas especiales y las implicaciones sociales de largo plazo de la IA avanzada. He participado como ponente en conferencias, universidades, foros diplomáticos y de políticas públicas, y eventos multiactor en ámbitos académicos, gubernamentales e internacionales.
+## Invitaciones
 
-En su consulta, por favor incluya como mínimo la fecha del evento, la ubicación, el formato, el público, la asistencia esperada, el tema, el tipo de sesión, la duración, otros ponentes confirmados, la compensación y la cobertura de viaje. Las solicitudes que omitan información logística básica podrían no recibir respuesta.
+Para asuntos de Societas e invitaciones para hablar, escriban a [ssaillant@societassapiens.org](mailto:ssaillant@societassapiens.org). Para consultas sobre mi trabajo en SaferAI, escriban a [said@safer-ai.org](mailto:said@safer-ai.org).
 
-Procuro responder a las invitaciones para hablar dentro de tres (3) días laborables, salvo que viajes u otras cargas de trabajo impidan una respuesta rápida.
+Utilicen el asunto **Invitación para hablar – [Nombre del evento] – [Fecha]**. Indiquen quién organiza, fecha y hora, lugar o plataforma, público y asistencia prevista, tema, tipo y duración de la sesión, ponentes confirmados, honorarios, gastos de viaje cubiertos y plazo de confirmación. Procuro responder en tres días hábiles, salvo que los viajes o la carga de trabajo lo impidan. Para viajes nacionales, prefiero cuatro semanas de antelación, y ocho para los internacionales.
 
-**Antelación para reservas:**  
-Para eventos presenciales, prefiero recibir al menos cuatro semanas de aviso para viajes nacionales y ocho semanas para viajes internacionales.
+| Actividad | Tarifa habitual fuera de la República Dominicana | Tarifa preferencial para la República Dominicana, disponible a solicitud |
+| --- | --- | --- |
+| Charla o conferencia, hasta una hora | US$4,500 | RD$200,000 |
+| Taller o sesión de formación | Cotización individual | Cotización individual |
 
-## Idiomas
+La tarifa preferencial está disponible para actividades en la República Dominicana. Para las demás actividades se aplica la tarifa habitual. El idioma de la sesión no determina los honorarios. Las tarifas no incluyen los impuestos aplicables; los gastos de viaje se cubren por separado.
 
-- Inglés
-- Español
-- Disponible para charlas, paneles, entrevistas y sesiones de preguntas y respuestas en cualquiera de los dos idiomas
+Cotizo por separado las asesorías y sesiones a puerta cerrada. Las actividades con varias sesiones o que exijan preparación adicional pueden superar la tarifa habitual. Para universidades, grupos estudiantiles, entidades sin fines de lucro y actos de interés público, puedo reducir los honorarios o prescindir de ellos según el tema y el presupuesto.
 
-## Temas de charla
+## Viaje y alojamiento
 
-Mis intervenciones suelen abarcar uno o más de los siguientes temas:
+La organización cubre pasajes, traslados, hotel y comidas salvo acuerdo distinto por escrito. Prefiero que reserve directamente y reembolse los gastos que yo adelante en un plazo de 30 días.
 
-- Gobernanza de la IA y diseño institucional
-- Seguridad de la IA, riesgo y distribución de beneficios
-- Frontier governance e innovación regulatoria
-- Zonas económicas especiales preparadas para IA y estrategia industrial
-- Estrategia del Sur Global para la IA avanzada
-- Diplomacia de la IA y coordinación entre potencias medias
-- Filosofía y política de la IA avanzada
+- Confirmen conmigo el lugar de salida, el itinerario y el asiento antes de reservar. Prefiero vuelos sin escalas. Solicito clase económica para vuelos de hasta diez horas y económica prémium o superior para vuelos internacionales de más de diez. La organización cubre los cargos por equipaje, selección de asiento y visado.
+- Prevean traslados entre aeropuerto, hotel y sede, salvo que se pueda ir a pie con facilidad y seguridad. Para trayectos locales largos o regresos nocturnos, solicito transporte de ida y vuelta en automóvil.
+- Si viajo en avión, solicito una habitación para no fumadores cerca de la sede, con wifi fiable e impuestos y tasas incluidos, para la víspera y las noches adicionales que requieran los vuelos.
 
-También acepto charlas a medida y conversaciones moderadas cuando el tema encaja con mi trabajo.
+## Durante el evento
 
-## Honorarios
+- Para mesas redondas, envíen las preguntas o el guion con al menos dos días hábiles de antelación. Solicito acceso a toda la conferencia y que la moderación aplique el código de conducta.
+- Prefiero usar mi portátil, una pantalla o proyector compatible con HDMI, una toma de corriente cercana y un micrófono de solapa o diadema. Agradezco un reloj visible y un mando para las diapositivas. Solicito una sede o plataforma accesible y, en línea, subtítulos en directo siempre que sea posible.
+- Usen mi nombre completo y las [biografías y fotografías oficiales](./README.md). Avísenme antes si habrá fotografías, grabación, transmisión en directo o uso promocional posterior. Agradezco una copia de las imágenes o grabaciones. Conservo los derechos sobre mis materiales salvo acuerdo distinto por escrito.
+- Les pido que protejan mis datos de contacto y de viaje. No autorizo su venta ni su difusión innecesaria. Agradezco medidas de salud y seguridad adecuadas. En actos especialmente sensibles, podría pedir medidas de seguridad adicionales.
 
-Cobro por la mayoría de mis intervenciones, especialmente en eventos organizados por empresas, asociaciones profesionales, conferencias con financiamiento, consultoras o eventos con boletería pagada.
-
-En el caso de universidades, grupos estudiantiles, organizaciones de interés público y entidades sin fines de lucro, puedo reducir o exonerar honorarios cuando el evento se alinea claramente con mi trabajo y las limitaciones presupuestarias justifican flexibilidad.
-
-### Tarifas estándar
-
-- **Charla en conferencia / keynote / conferencia pública (hasta 1 hora):** RD$200,000 (+ impuestos)
-- **Taller o sesión de formación (hasta 4 horas):** RD$400,000 (+ impuestos)
-- **Sesiones ampliadas de asesoría, estrategia o conversaciones cerradas:** cotización según el caso
-
-En intervenciones altamente personalizadas, eventos con múltiples sesiones o actividades que requieran preparación sustancial, podría cotizar por encima de la tarifa estándar.
-
-## Logística de viaje
-
-Para eventos presenciales, solicito que la organización anfitriona cubra pasaje aéreo, transporte terrestre, alojamiento y comidas, salvo acuerdo distinto por escrito.
-
-Dado que viajo con frecuencia a nivel internacional, conviene confirmar la ciudad de salida y la ruta antes de hacer cualquier reserva.
-
-### Vuelos
-
-Para vuelos de corta distancia (<10 horas), solicito clase económica con flexibilidad razonable para seleccionar una ruta práctica y asiento adecuado.  
-Para vuelos internacionales de larga distancia (>10 horas), solicito premium economy o una categoría superior.
-
-Prefiero, cuando resulte posible, vuelos directos o, en su defecto, el itinerario más práctico con pocas escalas.
-
-La organización anfitriona también debe cubrir cargos por equipaje, selección de asiento y tasas o costos de visa cuando apliquen.
-
-### Transporte terrestre
-
-Solicito transporte terrestre entre aeropuerto, hotel y sede del evento, salvo que el trayecto resulte sencillo y razonablemente caminable con seguridad.
-
-Para eventos locales que impliquen traslados largos o regreso nocturno, solicito servicio de automóvil ida y vuelta o rideshare.
-
-### Alojamiento
-
-Para eventos que requieran viaje aéreo, solicito alojamiento hotelero para la noche anterior a la intervención y, cuando resulte necesario, para la noche del evento o la noche siguiente, según el horario del vuelo.
-
-El alojamiento debe incluir:
-
-- Wi-Fi confiable
-- habitación para no fumadores
-- proximidad razonable a la sede
-- cobertura de impuestos y cargos estándar
-
-### Reembolsos
-
-Prefiero firmemente que la organización reserve directamente los componentes principales de viaje y alojamiento.  
-Si hiciera falta reembolso, solicito que se procese con prontitud y a más tardar dentro de un plazo de 30 días.
-
-## Logística del evento
-
-### Acceso al evento
-
-Para conferencias y eventos similares, solicito acceso completo al evento para poder interactuar con otros ponentes, participantes y organizadores.
-
-### Biografía y promoción
-
-Por favor soliciten mi biografía corta, biografía larga, fotografía oficial y enlaces sociales aprobados antes de publicar materiales promocionales.
-
-Les ruego usar mi nombre completo en toda comunicación formal y material promocional:
-
-**Said Saillant** o **Said Saillant, Ph.D.**, cuando el contexto del evento justifique el uso del título.
-
-Con frecuencia promuevo el evento a través de mis canales cuando el tiempo y el encaje lo permiten. En ese caso, agradeceré que me envíen texto sugerido, etiquetas, usuarios y piezas gráficas.
-
-### Montaje técnico
-
-Para charlas y presentaciones formales, prefiero usar mi propio computador portátil salvo acuerdo distinto.
-
-Mi configuración preferida incluye:
-
-- micrófono
-- proyector o pantalla con conexión HDMI o compatible
-- temporizador visible o confidence monitor, cuando resulte posible
-- fuente de electricidad cerca del área de intervención
-- clicker o control remoto de presentación, cuando haga falta
-
-Por accesibilidad y por calidad de grabación, prefiero claramente un micrófono lavalier o de diadema, aunque también puedo trabajar con micrófono de mano cuando haga falta.
-
-### Moderación
-
-Para paneles, fireside chats y conversaciones moderadas, solicito recibir las preguntas o al menos el enfoque previsto con no menos de dos días laborables de antelación.
-
-La moderación debe seguir el código de conducta del evento y debe procurar evitar acoso, interrupciones de mala fe y caos innecesario. Los eventos civilizados suelen salir mejor. Sorpresivo, ya sé.
-
-### Grabación y fotografía
-
-Por favor infórmenme con antelación si el evento será grabado, transmitido en vivo, fotografiado o reutilizado con fines promocionales futuros.
-
-Agradezco recibir copias de las fotos y grabaciones tomadas durante el evento.
-
-Salvo acuerdo contractual distinto por escrito, mis materiales de presentación siguen bajo mi propiedad intelectual.
-
-### Accesibilidad
-
-Solicito medidas estándar de accesibilidad tanto para eventos presenciales como remotos.
-
-En eventos presenciales, la sede debe cumplir con los requisitos de accesibilidad aplicables.  
-En eventos en línea, los organizadores deberían ofrecer subtítulos en vivo siempre que resulte posible y utilizar plataformas y materiales accesibles.
-
-### Salud y seguridad
-
-Prefiero que los anfitriones sigan prácticas sensatas de salud pública y seguridad, especialmente en eventos presenciales de alta densidad y en contextos de viajes internacionales.
-
-### Seguridad y privacidad
-
-Cuando un evento implique controversia pública, alta visibilidad o sensibilidad política, podría solicitar coordinación adicional en materia de seguridad.
-
-No consiento la venta ni el intercambio innecesario de mis datos personales. La información personal utilizada para reservas y logística debe manejarse con salvaguardas apropiadas de privacidad y seguridad.
-
-## Contacto
-
-Por favor envíen las invitaciones con el asunto:
-
-**Invitación para hablar – [Nombre del evento] – [Fecha]**
-
-Incluyan:
-
-- nombre del evento
-- organizador
-- fecha y hora
-- ubicación
-- formato (presencial / virtual / híbrido)
-- público y asistencia esperada
-- tema propuesto
-- tipo de sesión
-- honorarios o compensación
-- cobertura de viaje
-- fecha límite para confirmar
-
-Gracias por la invitación y por facilitar una planificación seria para todas las partes.
+[Biografías y materiales](./README.md) · [English rider](./speaker-rider.en.md)
