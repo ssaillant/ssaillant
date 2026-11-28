@@ -1,6 +1,6 @@
 # Said Saillant
 
-I’m a Dominican philosopher and a standards researcher at SaferAI. I earned my PhD in philosophy at MIT and did a postdoc at Harvard.
+I’m a philosopher and a standards researcher at SaferAI. I earned my PhD in philosophy at MIT and did a postdoc at Harvard.
 
 **Frontier AI standards.** I work on how AI developers assess risk and decide whether a system is ready for release. I contribute to international standards through the Dominican Republic’s national mirror committee for ISO/IEC JTC 1/SC 42. In a working group at the [International Association for Safe and Ethical AI (IASEAI)](https://iaseai.org/), I’m editing a draft standard for reinforcement-learning environments. [My work at SaferAI](https://www.safer-ai.org/about/said-saillant)
 
