@@ -19,6 +19,6 @@ Utilicen la fotografía preferida cuando sea posible y las biografías de esta c
 - **Societas business and speaking inquiries · Societas e invitaciones:** [ssaillant@societassapiens.org](mailto:ssaillant@societassapiens.org)
 - **SaferAI inquiries · Consultas sobre su trabajo en SaferAI:** [said@safer-ai.org](mailto:said@safer-ai.org)
 
-[LinkedIn](https://www.linkedin.com/in/saidsaillant/) · [X](https://twitter.com/saidsaillant/)
+[LinkedIn](https://www.linkedin.com/in/saidsaillant/) · [X](https://x.com/said_saillant)
 
 [Back to profile · Volver al perfil](../README.md)
